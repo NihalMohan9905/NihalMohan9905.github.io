@@ -15,6 +15,15 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/21d0e130-009e-442f-bb3c-6a0b642f362f" alt="Portfolio hero section in dark theme" width="100%" />
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dad3f23d-213b-4493-b450-4f8e3f8a7021" alt="Portfolio projects section with filters and project cards" width="100%" />
+</p>
+
 ## Features
 
 - **Dark and light themes** with a toggle that remembers your choice
